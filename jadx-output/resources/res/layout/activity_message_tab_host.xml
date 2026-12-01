@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:titlebar="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/color_activity_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.wuhenzhizao.titlebar.widget.CommonTitleBar
+        android:id="@+id/message_tab_host_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        titlebar:centerText="@string/message_tab_host_title"
+        titlebar:centerType="textView"
+        titlebar:fillStatusBar="true"
+        titlebar:leftImageResource="0x7f08022d"
+        titlebar:leftType="imageButton"
+        titlebar:showBottomLine="false"
+        titlebar:titleBarColor="@color/color_title_bg"/>
+    <com.flyco.tablayout.CommonTabLayout
+        android:id="@+id/message_tab_common"
+        android:background="#ffffffff"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        titlebar:tl_iconVisible="false"
+        titlebar:tl_indicator_color="@color/color_title_devices"
+        titlebar:tl_indicator_width="@dimen/dp_20"
+        titlebar:tl_textBold="SELECT"
+        titlebar:tl_textSelectColor="@color/color_title_devices"
+        titlebar:tl_textUnselectColor="#66000000"
+        titlebar:tl_textsize="@dimen/sp_16"/>
+    <FrameLayout
+        android:layout_gravity="center"
+        android:id="@+id/message_tab_frame_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

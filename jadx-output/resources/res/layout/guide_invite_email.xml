@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="@dimen/sp_16"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dp_10"
+        android:text="@string/account_family_guests_email_des"/>
+    <com.optimus.edittextfield.EditTextField
+        android:textSize="@dimen/sp_15"
+        android:textColor="#000"
+        android:id="@+id/guide_invite_devices_email"
+        android:background="@drawable/user_edit_bg"
+        android:paddingLeft="@dimen/dp_10"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10"
+        android:hint="@string/account_delete_email_title"
+        android:singleLine="true"
+        app:clearButtonDrawable="@drawable/edit_right_clean_icon"
+        app:clearButtonMode="whileEditing"/>
+    <Button
+        android:textColor="@color/color_title_text_white"
+        android:id="@+id/guide_invite_devices_send"
+        android:background="@drawable/bt_green_selector_duf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_15"
+        android:layout_marginTop="@dimen/dp_15"
+        android:layout_marginRight="@dimen/dp_15"
+        android:text="@string/forgot_bt_send"
+        android:textAllCaps="false"/>
+    <TextView
+        android:textSize="@dimen/sp_14"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dp_10"
+        android:text="@string/account_family_guests_share_des"/>
+</LinearLayout>

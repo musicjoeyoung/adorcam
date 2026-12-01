@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:titlebar="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/color_activity_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.wuhenzhizao.titlebar.widget.CommonTitleBar
+        android:id="@+id/tab_devices_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        titlebar:centerText="@string/tab_devices_title"
+        titlebar:centerTextColor="@color/color_title_text_white"
+        titlebar:centerTextSize="@dimen/sp_20"
+        titlebar:centerType="textView"
+        titlebar:fillStatusBar="true"
+        titlebar:leftImageResource="@drawable/title_bar_menu_selector"
+        titlebar:leftType="imageButton"
+        titlebar:rightCustomView="@layout/layout_title_right_custom"
+        titlebar:rightType="customView"
+        titlebar:showBottomLine="false"
+        titlebar:statusBarColor="@color/color_title_devices"
+        titlebar:titleBarColor="@color/color_title_devices"/>
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/tab_devices_refresh_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_10"
+        android:layout_marginRight="@dimen/dp_10"
+        titlebar:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <com.yanzhenjie.recyclerview.SwipeRecyclerView
+            android:id="@+id/tab_devices_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

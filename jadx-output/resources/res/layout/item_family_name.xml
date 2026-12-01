@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:background="@drawable/user_edit_bg"
+        android:padding="@dimen/dp_10"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_60">
+        <com.xm.adorcam.views.NiceImageView
+            android:id="@+id/a_guests_user_icon"
+            android:layout_width="@dimen/dp_42"
+            android:layout_height="@dimen/dp_42"
+            android:src="@drawable/user_icon"
+            android:layout_centerVertical="true"
+            app:is_circle="true"/>
+        <TextView
+            android:textSize="@dimen/sp_14"
+            android:textColor="#000"
+            android:id="@+id/a_guests_user_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_5"
+            android:text="email"
+            android:layout_toRightOf="@+id/a_guests_user_icon"
+            android:layout_centerVertical="true"/>
+    </RelativeLayout>
+    <TextView
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/color_user_menu_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:text="@string/account_guests_setting_shared_devices"/>
+</LinearLayout>

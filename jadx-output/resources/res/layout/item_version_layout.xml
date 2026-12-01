@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_64"
+        android:layout_marginLeft="@dimen/dp_18"
+        android:layout_marginRight="@dimen/dp_18">
+        <TextView
+            android:textColor="@color/color_user_menu_item_text"
+            android:id="@+id/item_version_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/gateway_version_system_version"
+            android:layout_centerVertical="true"/>
+        <TextView
+            android:textSize="@dimen/sp_13"
+            android:textColor="#ff2ccab1"
+            android:id="@+id/item_version_num"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_20"
+            android:text="HomeBase"
+            android:layout_alignParentRight="true"/>
+        <TextView
+            android:textSize="@dimen/sp_11"
+            android:id="@+id/item_version_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/dp_10"
+            android:text="2020-03-15 11:59:59"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentBottom="true"/>
+    </RelativeLayout>
+    <ImageView
+        android:id="@+id/item_version_line"
+        android:background="@drawable/item_line"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+</LinearLayout>

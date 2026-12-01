@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#fff8f8f8"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_20"
+        android:src="@drawable/add_type_item_home_a3"/>
+    <TextView
+        android:textSize="@dimen/sp_15"
+        android:textColor="@color/color_title_text_black"
+        android:gravity="center"
+        android:id="@+id/dialog_bind_error_tv"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_20"
+        android:text="添加失败"/>
+    <TextView
+        android:textSize="@dimen/sp_15"
+        android:textColor="@color/color_title_text_black"
+        android:gravity="center_vertical"
+        android:id="@+id/dialog_bind_error_des"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_30"
+        android:layout_marginTop="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_30"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:text="说明"
+        android:lineSpacingMultiplier="1.4"/>
+</LinearLayout>

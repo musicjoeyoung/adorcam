@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="@dimen/sp_12"
+        android:padding="@dimen/dp_10"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="定位城市"/>
+    <TextView
+        android:id="@+id/tv_location_city"
+        android:padding="@dimen/dp_10"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="北京"/>
+    <TextView
+        android:textSize="@dimen/sp_12"
+        android:padding="@dimen/dp_10"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="热门城市"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_hot_city"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

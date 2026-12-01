@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/color_activity_bg"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.wuhenzhizao.titlebar.widget.CommonTitleBar
+        android:id="@+id/user_country_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:centerText="@string/user_country_title"
+        app:centerType="textView"
+        app:fillStatusBar="true"
+        app:leftImageResource="0x7f08022d"
+        app:leftType="imageButton"
+        app:showBottomLine="false"
+        app:titleBarColor="@color/color_title_bg"/>
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/et_city_name"
+        android:background="@drawable/bg_cursor_gray"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dp_10"
+        android:layout_below="@+id/user_country_title_bar"
+        app:queryBackground="@null"
+        app:submitBackground="@null"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_city"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/et_city_name"/>
+    <com.xm.adorcam.views.SlideBar
+        android:id="@+id/slideBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/et_city_name"
+        android:layout_alignParentRight="true"/>
+</RelativeLayout>

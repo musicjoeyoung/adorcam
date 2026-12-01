@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <Button
+        android:textColor="#fff"
+        android:id="@+id/a_footer_guests_save_bt"
+        android:background="@drawable/bt_green_selector_duf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:text="@string/account_change_name_save"/>
+    <Button
+        android:textColor="@color/color_text_error_red"
+        android:id="@+id/a_footer_guests_delete"
+        android:background="@drawable/bt_red_selector"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginBottom="@dimen/dp_10"
+        android:text="@string/play_history_function_delete"/>
+</LinearLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_30"
+        android:layout_marginBottom="@dimen/dp_20"
+        android:src="@drawable/guide_home_base_connect_router_wifi"/>
+    <TextView
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/dp_30"
+        android:layout_marginTop="@dimen/dp_20"
+        android:layout_marginRight="@dimen/dp_30"
+        android:text="@string/add_device_guide_connect_phone_wifi"/>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <Button
+            android:textColor="@color/color_bt_text"
+            android:id="@+id/guide_connect_router_next"
+            android:background="@drawable/bt_green_selector_duf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/dp_32"
+            android:layout_marginTop="@dimen/dp_20"
+            android:layout_marginRight="@dimen/dp_32"
+            android:layout_marginBottom="@dimen/dp_20"
+            android:text="@string/add_device_guide_camera_next"
+            android:layout_alignParentBottom="true"
+            android:textAllCaps="false"/>
+        <TextView
+            android:textSize="@dimen/sp_16"
+            android:textColor="@color/color_text_error_red"
+            android:id="@+id/guide_connect_enable_wifi"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enable your phone&apos;s Wi-Fi"
+            android:layout_above="@+id/guide_connect_router_next"
+            android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,186 @@
+#cameraOn: 摄像机开关
+#network: 网络名称
+#deviceName: 设备名字
+#autoNight: 自动夜视
+#snooze: 休眠快捷键
+#spotlight: 聚光灯设置
+#power: 电池管理
+#quality: 画面质量
+#motion: 移动侦测
+#nightVision: 夜视设置
+#audio: 声音设置
+#deviceInfo: 设备信息
+#mountGuide: 安装向导
+#remove: 删除
+#reboot: 重启
+#time: 时间设置
+#storage: 存储
+#watermark: 水印
+#indicatorLight: 指示灯
+
+# A3 型号功能 单片机
+A3:
+  deviceName: true
+  network: true
+
+  cameraOn: true
+  autoNight: true
+  snooze: true
+
+  power: true
+  motion: true
+
+  audio: true
+
+  time: true
+  storage: true
+
+  deviceInfo: true
+  mountGuide: true
+
+  reboot: true
+  remove: true
+  indicatorLight: true
+
+#  A3-B 型号 单片机
+A3-B:
+  deviceName: true
+  network: true
+
+  cameraOn: true
+  autoNight: true
+  snooze: true
+
+  power: true
+  motion: true
+
+  audio: true
+
+  time: true
+  storage: true
+
+  deviceInfo: true
+  mountGuide: true
+
+  reboot: true
+  remove: true
+  indicatorLight: true
+#  C1和A3-B 型号 单机板
+C1:
+  deviceName: true
+  network: true
+
+  cameraOn: true
+  autoNight: true
+  snooze: true
+
+  power: true
+  motion: true
+
+  audio: true
+
+  time: true
+  storage: true
+
+  deviceInfo: true
+  mountGuide: true
+
+  reboot: true
+  remove: true
+  indicatorLight: true
+#  A4Pro 型号功能 单片机
+A4Pro:
+  deviceName: true
+  network: true
+
+  cameraOn: true
+  snooze: true
+
+  spotlight: true
+  power: true
+  quality: true
+  motion: true
+
+  watermark: 3
+  nightVision: true
+  audio: true
+
+  time: true
+  storage: true
+
+  deviceInfo: true
+  mountGuide: true
+
+  reboot: true
+  remove: true
+  indicatorLight: true
+camera:
+  deviceName: true
+  network: false
+
+  cameraOn: true
+  snooze: true
+
+  power: true
+  quality: true
+  motion: true
+
+  autoNight: true
+  nightVision: true
+  audio: true
+
+  time: false
+  storage: false
+  deviceInfo: true
+  mountGuide: true
+
+  reboot: false
+  remove: true
+  indicatorLight: true
+B1:
+  deviceName: true
+  network: false
+
+  cameraOn: true
+  snooze: true
+
+  power: true
+  quality: true
+  motion: true
+
+  autoNight: true
+  nightVision: true
+  audio: true
+
+  time: false
+  storage: false
+  deviceInfo: true
+  mountGuide: true
+
+  reboot: false
+  remove: true
+
+KK-IPC5:
+  deviceName: true
+  network: false
+
+  cameraOn: true
+  snooze: true
+
+  power: true
+  quality: true
+  motion: true
+
+  autoNight: true
+  nightVision: true
+  audio: true
+
+  time: false
+  storage: false
+  deviceInfo: true
+  mountGuide: true
+
+  reboot: false
+  remove: true
+  wideDynaRange: true
+

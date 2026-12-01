@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/color_title_text_white">
+    <item android:drawable="@color/color_user_menu_email"/>
+</ripple>

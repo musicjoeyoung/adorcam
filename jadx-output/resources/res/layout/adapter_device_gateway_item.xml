@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_85">
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dp_5"
+        app:cardCornerRadius="@dimen/dp_5">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_75">
+            <ImageView
+                android:id="@+id/a_device_gateway_icon"
+                android:layout_width="@dimen/dp_48"
+                android:layout_height="@dimen/dp_48"
+                android:layout_marginLeft="@dimen/dp_10"
+                android:src="@drawable/icon_model_gateway"
+                android:layout_centerVertical="true"/>
+            <TextView
+                android:textSize="@dimen/sp_17"
+                android:textColor="#ff282828"
+                android:ellipsize="end"
+                android:id="@+id/a_device_gateway_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/dp_10"
+                android:layout_marginRight="@dimen/dp_10"
+                android:text="基站"
+                android:singleLine="true"
+                android:layout_toLeftOf="@+id/a_device_gateway_setting"
+                android:layout_toRightOf="@+id/a_device_gateway_icon"
+                android:layout_centerVertical="true"/>
+            <ImageView
+                android:id="@+id/a_device_gateway_setting"
+                android:layout_width="@dimen/dp_20"
+                android:layout_height="@dimen/dp_22"
+                android:layout_marginRight="@dimen/dp_21"
+                android:src="@drawable/icon_setting_down"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"/>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/color_activity_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <Button
+        android:textSize="@dimen/sp_17"
+        android:textColor="#fff"
+        android:id="@+id/f_devices_add_device"
+        android:background="@drawable/bt_green_selector_duf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/dp_30"
+        android:text="@string/fragment_devices_add"
+        android:onClick="onAddDevice"
+        android:textAllCaps="false"/>
+</LinearLayout>

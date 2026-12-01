@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:titlebar="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/color_activity_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.wuhenzhizao.titlebar.widget.CommonTitleBar
+        android:id="@+id/add_device_guide_title_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        titlebar:centerText="@string/add_device_guide_title"
+        titlebar:centerType="textView"
+        titlebar:fillStatusBar="true"
+        titlebar:leftImageResource="0x7f08022d"
+        titlebar:leftType="imageButton"
+        titlebar:rightText="@string/add_device_guide_title_cancel"
+        titlebar:rightTextColor="@color/color_title_devices"
+        titlebar:rightType="textView"
+        titlebar:showBottomLine="false"
+        titlebar:titleBarColor="@color/color_title_bg"/>
+    <com.xm.adorcam.views.NoScrollViewPager
+        android:id="@+id/add_device_guide_view_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>
